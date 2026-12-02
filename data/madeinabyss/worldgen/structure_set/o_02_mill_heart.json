@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:o_02_mill_heart",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5102,
+    "spacing": 34,
+    "separation": 16,
+    "spread_type": "linear"
+  }
+}

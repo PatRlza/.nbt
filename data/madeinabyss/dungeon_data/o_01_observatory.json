@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_01_observatory",
+  "display_name": "Обсерватория первых карт",
+  "layer": 0,
+  "district": "north-east",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    34,
+    26,
+    33
+  ],
+  "mechanics": [
+    "N1",
+    "N2",
+    "N4",
+    "S3"
+  ],
+  "create_mode": "none",
+  "required_parts": [
+    "entrance",
+    "archive",
+    "meridian_hall",
+    "false_lights",
+    "echo_well",
+    "upper_platform",
+    "reward"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "map_piece_1",
+    "bearing_north",
+    "bearing_east",
+    "false_beacons_solved",
+    "echo_route_found",
+    "observatory_cache_open",
+    "reward_claimed"
+  ],
+  "reward": "Старая карта Орта",
+  "fallback": "Поворотные указатели через таблички/рычаги вместо Create-туретблов",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

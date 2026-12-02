@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_03_cistern",
+  "display_name": "Цистерна приливов",
+  "layer": 0,
+  "district": "south",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    44,
+    24,
+    41
+  ],
+  "mechanics": [
+    "F1",
+    "F2",
+    "F5",
+    "G2",
+    "L3"
+  ],
+  "create_mode": "optional",
+  "required_parts": [
+    "entrance",
+    "distribution",
+    "tide_gate",
+    "flooded_store",
+    "pump",
+    "reward"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "cistern_inlet_open",
+    "reservoir_a_full",
+    "reservoir_b_level",
+    "tide_gate_open",
+    "pump_repaired",
+    "lower_cache_reached",
+    "reward_claimed"
+  ],
+  "reward": "Водостойкий контейнер",
+  "fallback": "Ручная помпа, 4-позиционные клапаны, вёдра, аварийная заслонка",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

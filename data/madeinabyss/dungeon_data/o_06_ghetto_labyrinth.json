@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_06_ghetto_labyrinth",
+  "display_name": "Вертикальный лабиринт гетто",
+  "layer": 0,
+  "district": "cliff",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    40,
+    50,
+    30
+  ],
+  "mechanics": [
+    "G3",
+    "N1",
+    "E3",
+    "L1",
+    "L2"
+  ],
+  "create_mode": "none",
+  "required_parts": [
+    "entrance",
+    "stair_shaft",
+    "courtyard",
+    "bridge_store",
+    "quiet_path",
+    "lower_winch"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "upper_route_marked",
+    "bridge_parts_found",
+    "bridge_repaired",
+    "quiet_path_open",
+    "lift_balanced",
+    "ghetto_trust_level",
+    "reward_claimed"
+  ],
+  "reward": "Короткая карта гетто",
+  "fallback": "Социальное прохождение (помощь жителям) + ручной подъёмник",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

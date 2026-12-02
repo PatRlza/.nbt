@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_07_relic_archive",
+  "display_name": "Запечатанный архив реликвий",
+  "layer": 0,
+  "district": "east",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    36,
+    22,
+    35
+  ],
+  "mechanics": [
+    "S1",
+    "K2",
+    "G2",
+    "L2"
+  ],
+  "create_mode": "none",
+  "required_parts": [
+    "entrance",
+    "intake",
+    "weighing",
+    "resonance",
+    "storage",
+    "reward"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "archive_log_found",
+    "weights_matched",
+    "resonance_tuned",
+    "safe_case_selected",
+    "archive_reward_claimed",
+    "reward_claimed"
+  ],
+  "reward": "Оценочная лупа",
+  "fallback": "Ручные весы, последовательность нот, маркировка ящиков",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

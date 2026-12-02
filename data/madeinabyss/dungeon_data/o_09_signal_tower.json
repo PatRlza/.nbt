@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_09_signal_tower",
+  "display_name": "Башня дальнего сигнала",
+  "layer": 0,
+  "district": "caldera",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    24,
+    40,
+    27
+  ],
+  "mechanics": [
+    "S1",
+    "S2",
+    "N1",
+    "N4",
+    "L4"
+  ],
+  "create_mode": "optional",
+  "required_parts": [
+    "entrance",
+    "guard",
+    "bell_hall",
+    "flag_platform",
+    "wind_gallery",
+    "top_post"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "bell_sequence_ok",
+    "flag_code_set",
+    "wind_direction_known",
+    "signal_sent",
+    "signal_acknowledged",
+    "reward_claimed"
+  ],
+  "reward": "Сигнальный фонарь",
+  "fallback": "Ручной колокол, флаги, флюгер, подтверждение снизу",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

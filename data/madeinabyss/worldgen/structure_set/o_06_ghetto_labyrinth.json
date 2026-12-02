@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:o_06_ghetto_labyrinth",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5106,
+    "spacing": 36,
+    "separation": 16,
+    "spread_type": "linear"
+  }
+}

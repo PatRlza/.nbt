@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_10_training",
+  "display_name": "Полигон Красных свистков",
+  "layer": 0,
+  "district": "west",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    32,
+    10,
+    28
+  ],
+  "mechanics": [
+    "G3",
+    "L2",
+    "L3",
+    "N2",
+    "K1",
+    "F1"
+  ],
+  "create_mode": "none",
+  "required_parts": [
+    "rack",
+    "climb_wall",
+    "bridge",
+    "hand_lift",
+    "water",
+    "carry",
+    "lookout"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "rope_tied",
+    "mask_checked",
+    "lamp_checked",
+    "bridge_crossed",
+    "cargo_delivered",
+    "training_signal_sent",
+    "red_whistle_trial_complete",
+    "reward_claimed"
+  ],
+  "reward": "Стартовый комплект T0",
+  "fallback": "Полностью ванильное прохождение (канаты, рычаги, лестницы)",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

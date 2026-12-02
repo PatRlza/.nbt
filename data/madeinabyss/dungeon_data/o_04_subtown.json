@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_04_subtown",
+  "display_name": "Подгород первых стоянок",
+  "layer": 0,
+  "district": "central",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    50,
+    30,
+    48
+  ],
+  "mechanics": [
+    "N2",
+    "N4",
+    "G2",
+    "S1",
+    "L2"
+  ],
+  "create_mode": "none",
+  "required_parts": [
+    "entrance",
+    "store",
+    "tent_street",
+    "map_hall",
+    "weighing",
+    "reward"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "camp_marker_found",
+    "map_fragments_placed",
+    "lift_weight_balanced",
+    "old_signal_tuned",
+    "chronicler_room_open",
+    "reward_claimed"
+  ],
+  "reward": "Архив основания Орта",
+  "fallback": "Ручной подъёмный стол, резонатор, метки лагеря",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

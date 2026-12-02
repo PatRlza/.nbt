@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:o_09_signal_tower",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5109,
+    "spacing": 40,
+    "separation": 20,
+    "spread_type": "linear"
+  }
+}

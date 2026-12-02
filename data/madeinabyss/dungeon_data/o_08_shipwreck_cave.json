@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_08_shipwreck_cave",
+  "display_name": "Пещера выброшенных кораблей",
+  "layer": 0,
+  "district": "coast",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    46,
+    26,
+    43
+  ],
+  "mechanics": [
+    "F5",
+    "N3",
+    "E1",
+    "L2"
+  ],
+  "create_mode": "none",
+  "required_parts": [
+    "entrance",
+    "hull_hall",
+    "tide_pocket",
+    "net_cavern",
+    "air_chamber",
+    "reward"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "tide_window_known",
+    "net_passage_open",
+    "air_pocket_found",
+    "boat_cache_open",
+    "reward_claimed"
+  ],
+  "reward": "Карта приливов",
+  "fallback": "Ожидание прилива, нож/пила Create, тепловой индикатор",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

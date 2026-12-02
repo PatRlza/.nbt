@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:o_08_shipwreck_cave",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5108,
+    "spacing": 38,
+    "separation": 16,
+    "spread_type": "linear"
+  }
+}

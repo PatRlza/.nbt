@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:o_05_cargo_descent",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5105,
+    "spacing": 36,
+    "separation": 16,
+    "spread_type": "linear"
+  }
+}

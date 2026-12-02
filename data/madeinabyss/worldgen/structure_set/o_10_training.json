@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:o_10_training",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5110,
+    "spacing": 34,
+    "separation": 18,
+    "spread_type": "linear"
+  }
+}

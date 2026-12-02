@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_02_mill_heart",
+  "display_name": "Сердце северных мельниц",
+  "layer": 0,
+  "district": "north",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    40,
+    28,
+    35
+  ],
+  "mechanics": [
+    "K1",
+    "K2",
+    "F1",
+    "G1"
+  ],
+  "create_mode": "optional",
+  "required_parts": [
+    "entrance",
+    "main_shaft",
+    "ratio_room",
+    "pump_room",
+    "counterweight",
+    "reward"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "main_shaft_connected",
+    "ratio_correct",
+    "water_pressure_ok",
+    "counterweight_balanced",
+    "mill_archive_open",
+    "reward_claimed"
+  ],
+  "reward": "Ремкомплект механизма",
+  "fallback": "Ручной вороток + редстоун-схема + ручная помпа",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

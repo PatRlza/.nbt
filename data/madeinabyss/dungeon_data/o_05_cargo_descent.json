@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "abyss:o_05_cargo_descent",
+  "display_name": "Старый грузовой спуск",
+  "layer": 0,
+  "district": "south",
+  "unique_in_world": true,
+  "max_per_layer": 1,
+  "size": [
+    38,
+    46,
+    37
+  ],
+  "mechanics": [
+    "G1",
+    "G3",
+    "K1",
+    "F5",
+    "L3",
+    "L4"
+  ],
+  "create_mode": "optional",
+  "required_parts": [
+    "entrance",
+    "cargo_yard",
+    "tide_lock",
+    "vertical_shaft",
+    "false_marker",
+    "lower_station",
+    "safety"
+  ],
+  "fallback_required": true,
+  "controller_flags": [
+    "cargo_balance_ok",
+    "tide_cycle_safe",
+    "brake_repaired",
+    "false_marker_route",
+    "lower_station_powered",
+    "illegal_descent_unlocked",
+    "reward_claimed"
+  ],
+  "reward": "Усиленная страховочная связка",
+  "fallback": "Ручные лебёдки, цепные блоки, противовесы, ведёрный слив, резервный тормоз",
+  "reset_policy": "mechanisms_only_keep_reward",
+  "activation_radius": 48,
+  "max_ticking_block_entities_per_room": 60,
+  "max_active_entities_per_room": 25
+}

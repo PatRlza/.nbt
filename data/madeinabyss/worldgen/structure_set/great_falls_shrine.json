@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:great_falls_shrine",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1002,
+    "spacing": 44,
+    "separation": 20,
+    "spread_type": "linear"
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "guild_hall",
+    "kind": "surface",
+    "size": [
+      37,
+      22,
+      29
+    ],
+    "blocks": 8047
+  },
+  {
+    "name": "great_falls_shrine",
+    "kind": "surface",
+    "size": [
+      39,
+      34,
+      22
+    ],
+    "blocks": 11498
+  },
+  {
+    "name": "sunken_cathedral",
+    "kind": "underground",
+    "size": [
+      37,
+      26,
+      38
+    ],
+    "blocks": 7635
+  },
+  {
+    "name": "spiral_prison",
+    "kind": "underground",
+    "size": [
+      25,
+      45,
+      25
+    ],
+    "blocks": 19845
+  },
+  {
+    "name": "colossal_forest",
+    "kind": "underground",
+    "size": [
+      41,
+      22,
+      41
+    ],
+    "blocks": 9062
+  },
+  {
+    "name": "golden_palace",
+    "kind": "surface",
+    "size": [
+      41,
+      23,
+      33
+    ],
+    "blocks": 7812
+  },
+  {
+    "name": "relic_vault",
+    "kind": "underground",
+    "size": [
+      33,
+      20,
+      33
+    ],
+    "blocks": 4981
+  },
+  {
+    "name": "beast_hive",
+    "kind": "underground",
+    "size": [
+      37,
+      22,
+      37
+    ],
+    "blocks": 7095
+  },
+  {
+    "name": "abyss_monument",
+    "kind": "surface",
+    "size": [
+      37,
+      28,
+      37
+    ],
+    "blocks": 7288
+  },
+  {
+    "name": "ghetto",
+    "kind": "underground",
+    "pieces": 8,
+    "jigsaw": true
+  }
+]

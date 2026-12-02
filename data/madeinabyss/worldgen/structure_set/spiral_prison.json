@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:spiral_prison",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1004,
+    "spacing": 36,
+    "separation": 16,
+    "spread_type": "linear"
+  }
+}

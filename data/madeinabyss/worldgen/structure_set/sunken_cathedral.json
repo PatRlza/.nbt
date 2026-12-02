@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:sunken_cathedral",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1003,
+    "spacing": 40,
+    "separation": 18,
+    "spread_type": "linear"
+  }
+}

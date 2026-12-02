@@ -604,5 +604,165 @@
       4
     ],
     "blocks": 39
+  },
+  {
+    "name": "shed",
+    "kind": "surface",
+    "size": [
+      7,
+      8,
+      7
+    ],
+    "blocks": 268
+  },
+  {
+    "name": "canopy",
+    "kind": "surface",
+    "size": [
+      5,
+      5,
+      5
+    ],
+    "blocks": 61
+  },
+  {
+    "name": "laundry",
+    "kind": "surface",
+    "size": [
+      7,
+      4,
+      5
+    ],
+    "blocks": 71
+  },
+  {
+    "name": "bakery",
+    "kind": "surface",
+    "size": [
+      9,
+      10,
+      9
+    ],
+    "blocks": 589
+  },
+  {
+    "name": "fire_reservoir",
+    "kind": "surface",
+    "size": [
+      7,
+      5,
+      8
+    ],
+    "blocks": 141
+  },
+  {
+    "name": "abandoned_building",
+    "kind": "surface",
+    "size": [
+      9,
+      10,
+      9
+    ],
+    "blocks": 589
+  },
+  {
+    "name": "house_returned_delver",
+    "kind": "surface",
+    "size": [
+      11,
+      13,
+      10
+    ],
+    "blocks": 1089
+  },
+  {
+    "name": "cart_wreck",
+    "kind": "surface",
+    "size": [
+      5,
+      3,
+      4
+    ],
+    "blocks": 27
+  },
+  {
+    "name": "fountain",
+    "kind": "surface",
+    "size": [
+      7,
+      4,
+      7
+    ],
+    "blocks": 101
+  },
+  {
+    "name": "greenhouse",
+    "kind": "surface",
+    "size": [
+      9,
+      8,
+      8
+    ],
+    "blocks": 407
+  },
+  {
+    "name": "watchtower",
+    "kind": "surface",
+    "size": [
+      9,
+      20,
+      10
+    ],
+    "blocks": 1415
+  },
+  {
+    "name": "relic_exchange",
+    "kind": "surface",
+    "size": [
+      7,
+      5,
+      5
+    ],
+    "blocks": 96
+  },
+  {
+    "name": "knot_training",
+    "kind": "surface",
+    "size": [
+      7,
+      4,
+      6
+    ],
+    "blocks": 88
+  },
+  {
+    "name": "animal_pen",
+    "kind": "surface",
+    "size": [
+      9,
+      3,
+      8
+    ],
+    "blocks": 127
+  },
+  {
+    "name": "depth_marker",
+    "kind": "surface",
+    "size": [
+      3,
+      5,
+      3
+    ],
+    "blocks": 14
+  },
+  {
+    "name": "lantern_repair",
+    "kind": "surface",
+    "size": [
+      7,
+      8,
+      7
+    ],
+    "blocks": 268
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:cart_wreck",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6908,
+    "spacing": 12,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

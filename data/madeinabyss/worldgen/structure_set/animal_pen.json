@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:animal_pen",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6914,
+    "spacing": 16,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

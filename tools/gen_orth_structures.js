@@ -763,6 +763,145 @@ function memorialNiche(b) {
   sign(b, 2, 4, 3, "ПАВШИМ");
 }
 
+/* ============================ EXTRA SMALL STRUCTURES & POI ============================ */
+function shed(b) {
+  const W = 7, D = 6, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.COBBLE);
+  b.hollow(0, W - 1, 1, 3, 0, D - 1, [B.SPRUCE, null], [B.SPRUCE, null], [B.SPRUCE, null]);
+  arch(b, 3, 1, D - 1, "south", 2, 2);
+  gableRoof(b, 0, W - 1, 0, D - 1, 4, [B.BROWN_TERRACOTTA, null], "x");
+  b.set(1, 1, 1, B.BARREL); b.set(2, 1, 1, B.HAY); b.set(5, 1, 4, B.SPRUCE_LOG); b.set(4, 2, 4, B.CHEST);
+  sign(b, 3, 3, D, "САРАЙ");
+}
+function canopy(b) {
+  const W = 5, D = 5, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.SMOOTHSTONE);
+  for (const [px, pz] of [[1, 1], [3, 1], [1, 3], [3, 3]]) b.pillar(px, pz, 1, 3, B.DARKOAK);
+  b.fill(1, 3, 4, 4, 1, 3, B.TERRA);
+  b.set(2, 1, 2, B.BARREL); b.set(2, 2, 2, B.SPRUCE);
+}
+function laundry(b) {
+  const W = 7, D = 5, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.SMOOTHSTONE);
+  b.pillar(1, 1, 1, 3, B.DARKOAK); b.pillar(5, 1, 1, 3, B.DARKOAK); b.fill(1, 5, 3, 3, 1, 1, B.DARKOAK);
+  for (let x = 1; x <= 5; x++) b.set(x, 2, 1, b.rng.chance(0.5) ? B.WHITE_WOOL : B.CYAN_WOOL);
+  b.set(2, 1, 3, B.CAULDRON, {}); b.set(4, 1, 3, B.BARREL);
+  sign(b, 3, 3, 4, "ПРАЧЕЧНАЯ");
+}
+function bakery(b) {
+  const W = 9, D = 8, H = 6;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.CHISELED);
+  b.hollow(0, W - 1, 1, 4, 0, D - 1, [B.PLASTER, null], [B.OAK, null], [B.TERRA, null]);
+  arch(b, 4, 1, D - 1, "south", 2, 2); window(b, 1, 2, D - 1); window(b, 7, 2, D - 1);
+  gableRoof(b, 0, W - 1, 0, D - 1, 5, [B.RED_TERRACOTTA, null], "x");
+  b.set(2, 1, 2, B.FURNACE); b.set(2, 2, 2, B.SMOKER); b.fill(5, 7, 1, 1, 2, 3, B.OAK);
+  b.set(6, 2, 2, B.BARREL); b.set(7, 2, 3, B.CHEST); b.set(3, 3, 1, B.LANTERN);
+  sign(b, 4, 4, D, "ПЕКАРНЯ");
+}
+function fireReservoir(b) {
+  const W = 7, D = 7, H = 5;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.CHISELED);
+  b.hollow(1, W - 2, 1, 3, 1, D - 2, [B.PRISMARINE_BRICKS, null], [B.COBBLE, null], [B.PRISMARINE, null]);
+  b.fill(2, W - 3, 1, 2, 2, D - 3, WATER[0], WATER[1]);
+  b.set(3, 4, 3, B.C_PIPE); b.set(3, 3, 3, B.C_VALVE);
+  sign(b, 3, 3, D, "ВОДА");
+}
+function abandonedBuilding(b) {
+  const W = 9, D = 8, H = 6;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.COBBLE);
+  b.hollow(0, W - 1, 1, 4, 0, D - 1, [B.MOSSY, null], [B.COBBLE, null], [B.MOSSY, null]);
+  arch(b, 4, 1, D - 1, "south", 1, 2); b.set(2, 2, D - 1, B.COBBLE); b.set(6, 2, D - 1, B.COBBLE);
+  gableRoof(b, 0, W - 1, 0, D - 1, 5, [B.BROWN_TERRACOTTA, null], "x");
+  b.set(1, 1, 1, B.BARREL); b.set(6, 1, 1, B.CHEST); b.set(3, 2, 1, B.COBWEB); b.set(7, 2, 5, B.COBWEB);
+  b.set(5, 1, 5, B.MOSS); b.set(2, 1, 6, B.BROWN_WOOL);
+  sign(b, 4, 3, D, "ЗАБРОШЕНО");
+}
+function houseReturnedDelver(b) {
+  const W = 11, D = 9, H = 9;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.CHISELED);
+  b.hollow(0, W - 1, 1, 6, 0, D - 1, [B.PLASTER, null], [B.OAK, null], [B.SPRUCE, null]);
+  arch(b, 5, 1, D - 1, "south", 1, 2); window(b, 2, 3, D - 1); window(b, 8, 3, D - 1);
+  gableRoof(b, 0, W - 1, 0, D - 1, 7, [B.BROWN_TERRACOTTA, null], "z");
+  // damaged gear, relic items, repair traces, map with danger mark
+  b.set(1, 2, 1, B.C_ROPE); b.set(2, 2, 1, B.BROWN_WOOL); b.set(3, 1, 1, B.CHEST);
+  b.set(8, 1, 2, B.CARTOGRAPHY); b.set(9, 2, 2, B.BUD); b.set(6, 2, 5, B.SPRUCE);
+  b.set(4, 1, 6, B.CRACKED); b.set(2, 5, 1, B.LANTERN);
+  sign(b, 5, 4, D, "ВЕРНУЛСЯ");
+}
+function cartWreck(b) {
+  const W = 5, D = 4, H = 3;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.SMOOTHSTONE);
+  b.set(1, 1, 1, B.OAK); b.set(2, 1, 1, B.OAK); b.set(3, 1, 1, B.OAK); // broken cart bed
+  b.set(1, 1, 2, B.BARREL); b.set(3, 1, 2, B.COBBLE); // spilled load + broken wheel
+  b.set(2, 2, 1, B.SPRUCE);
+}
+function fountain(b) {
+  const W = 7, D = 7, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.CHISELED);
+  ring(b, 3, 3, 1, 2, 1, B.CHISELED); disc(b, 3, 3, 1, 1, WATER[0], WATER[1]);
+  b.set(3, 2, 3, B.C_PIPE); b.set(3, 3, 3, B.SEA);
+  sign(b, 3, 3, 6, "ФОНТАН");
+}
+function greenhouse(b) {
+  const W = 9, D = 7, H = 5;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.CHISELED);
+  b.hollow(0, W - 1, 1, 3, 0, D - 1, [B.GLASS, null], [B.COARSE, null], [B.GLASS, null]);
+  arch(b, 4, 1, D - 1, "south", 2, 2);
+  gableRoof(b, 0, W - 1, 0, D - 1, 4, [B.GLASS, null], "x");
+  for (let x = 2; x <= 6; x += 2) { b.set(x, 1, 2, B.FLOWER_POT); b.set(x, 1, 4, B.AZALEA); }
+  b.set(7, 1, 5, B.WATER_CAULDRON || B.CAULDRON, {});
+  sign(b, 4, 3, D, "ТЕПЛИЦА");
+}
+function watchtower(b) {
+  const W = 9, D = 9, H = 20;
+  b.hollow(0, W - 1, 0, 12, 0, D - 1, [B.CALCITE, null], [B.SMOOTHSTONE, null], [B.SMQ, null]);
+  b.hollow(2, W - 3, 13, H - 1, 2, D - 3, [B.SPRUCE, null], [B.SPRUCE, null], [B.DARKOAK, null]);
+  arch(b, 4, 1, D - 1, "south", 1, 2);
+  b.set(4, H - 2, 4, B.BELL); b.set(6, H - 2, 6, B.C_NIXIE, {});
+  b.set(4, 13, 6, B.LEVER[0], { face: "floor", facing: "north", powered: "false" });
+  ladderShaft(b, 1, 1, 1, H - 2, "west");
+  sign(b, 4, 3, D, "БАШНЯ");
+}
+function relicExchange(b) {
+  const W = 7, D = 5, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.SMOOTHSTONE);
+  b.pillar(1, 1, 1, 3, B.DARKOAK); b.pillar(5, 1, 1, 3, B.DARKOAK); b.fill(1, 5, 4, 4, 1, 3, B.CYAN_WOOL);
+  b.fill(2, 4, 1, 1, 2, 2, B.SPRUCE); b.set(2, 2, 2, B.TINTED); b.set(4, 2, 2, B.CHEST);
+  sign(b, 3, 3, 4, "ОБМЕН");
+}
+function knotTraining(b) {
+  const W = 7, D = 6, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.SMOOTHSTONE);
+  b.pillar(1, 1, 1, 3, B.DARKOAK); b.pillar(5, 1, 1, 3, B.DARKOAK); b.fill(1, 5, 3, 3, 1, 1, B.DARKOAK);
+  for (let x = 1; x <= 5; x += 2) b.set(x, 2, 1, B.C_ROPE);
+  b.set(3, 1, 4, B.SPRUCE); sign(b, 3, 3, 5, "УЗЛЫ");
+}
+function animalPen(b) {
+  const W = 9, D = 7, H = 3;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.COARSE);
+  for (let x = 0; x <= W - 1; x++) { b.set(x, 1, 0, B.OAK); b.set(x, 1, D - 1, B.OAK); }
+  for (let z = 0; z <= D - 1; z++) { b.set(0, 1, z, B.OAK); b.set(W - 1, 1, z, B.OAK); }
+  b.set(2, 1, 2, B.HAY); b.set(6, 1, 4, B.HAY); b.set(4, 1, 3, B.CAULDRON, {});
+  sign(b, 4, 2, D, "ДВОР");
+}
+function depthMarker(b) {
+  const W = 3, D = 3, H = 5;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.CHISELED);
+  b.pillar(1, 1, 1, 4, B.CHISELED);
+  b.set(1, 3, 1, B.C_NIXIE, {}); b.set(1, 2, 1, B.BELL, {});
+  sign(b, 1, 4, 2, "ГЛУБИНА");
+}
+function lanternRepair(b) {
+  const W = 7, D = 6, H = 4;
+  b.fill(0, W - 1, 0, 0, 0, D - 1, B.SMOOTHSTONE);
+  b.hollow(0, W - 1, 1, 3, 0, D - 1, [B.SPRUCE, null], [B.SPRUCE, null], [B.SPRUCE, null]);
+  arch(b, 3, 1, D - 1, "south", 1, 2);
+  gableRoof(b, 0, W - 1, 0, D - 1, 4, [B.BROWN_TERRACOTTA, null], "x");
+  b.fill(1, 5, 1, 1, 2, 2, B.OAK); b.set(2, 2, 2, B.LANTERN); b.set(4, 2, 2, B.LANTERN);
+  b.set(5, 1, 4, B.CHEST); b.set(1, 2, 4, B.BARREL);
+  sign(b, 3, 3, D, "ФОНАРИ");
+}
+
 /* ============================ registry ============================ */
 const S = [
   // canonical
@@ -815,6 +954,23 @@ const S = [
   ["notice_board", noticeBoard, "surface", 12, 6, 6802, "beard_thin"],
   ["rope_rack", ropeRack, "surface", 12, 6, 6803, "beard_thin"],
   ["memorial_niche", memorialNiche, "surface", 14, 6, 6804, "beard_thin"],
+  // extra small structures & POI
+  ["shed", shed, "surface", 16, 6, 6901, "beard_thin"],
+  ["canopy", canopy, "surface", 14, 6, 6902, "beard_thin"],
+  ["laundry", laundry, "surface", 16, 6, 6903, "beard_thin"],
+  ["bakery", bakery, "surface", 18, 8, 6904, "beard_thin"],
+  ["fire_reservoir", fireReservoir, "surface", 16, 6, 6905, "beard_thin"],
+  ["abandoned_building", abandonedBuilding, "surface", 18, 8, 6906, "beard_thin"],
+  ["house_returned_delver", houseReturnedDelver, "surface", 22, 10, 6907, "beard_thin"],
+  ["cart_wreck", cartWreck, "surface", 12, 6, 6908, "beard_thin"],
+  ["fountain", fountain, "surface", 14, 6, 6909, "beard_thin"],
+  ["greenhouse", greenhouse, "surface", 18, 8, 6910, "beard_thin"],
+  ["watchtower", watchtower, "surface", 26, 12, 6911, "beard_thin"],
+  ["relic_exchange", relicExchange, "surface", 14, 6, 6912, "beard_thin"],
+  ["knot_training", knotTraining, "surface", 14, 6, 6913, "beard_thin"],
+  ["animal_pen", animalPen, "surface", 16, 6, 6914, "beard_thin"],
+  ["depth_marker", depthMarker, "surface", 12, 6, 6915, "beard_thin"],
+  ["lantern_repair", lanternRepair, "surface", 16, 6, 6916, "beard_thin"],
 ];
 
 /* ============================ emit ============================ */

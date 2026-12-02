@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:greenhouse",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6910,
+    "spacing": 18,
+    "separation": 8,
+    "spread_type": "linear"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:lantern_repair",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6916,
+    "spacing": 16,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

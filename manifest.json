@@ -1,102 +1,98 @@
 [
   {
-    "name": "whistle_shrine",
+    "name": "guild_hall",
     "kind": "surface",
     "size": [
-      15,
-      8,
-      15
+      37,
+      22,
+      29
     ],
-    "blocks": 494
+    "blocks": 8047
   },
   {
-    "name": "relic_cache",
+    "name": "great_falls_shrine",
+    "kind": "surface",
+    "size": [
+      39,
+      34,
+      22
+    ],
+    "blocks": 11498
+  },
+  {
+    "name": "sunken_cathedral",
     "kind": "underground",
     "size": [
-      9,
-      6,
-      9
+      37,
+      26,
+      38
     ],
-    "blocks": 318
+    "blocks": 7635
   },
   {
-    "name": "abandoned_camp",
-    "kind": "surface",
-    "size": [
-      17,
-      4,
-      17
-    ],
-    "blocks": 437
-  },
-  {
-    "name": "bone_spire",
-    "kind": "surface",
-    "size": [
-      11,
-      30,
-      11
-    ],
-    "blocks": 1101
-  },
-  {
-    "name": "crystal_grotto",
-    "kind": "underground",
-    "size": [
-      21,
-      13,
-      21
-    ],
-    "blocks": 3126
-  },
-  {
-    "name": "watcher_outpost",
-    "kind": "surface",
-    "size": [
-      13,
-      17,
-      13
-    ],
-    "blocks": 945
-  },
-  {
-    "name": "first_layer_ruins",
+    "name": "spiral_prison",
     "kind": "underground",
     "size": [
       25,
-      14,
+      45,
       25
     ],
-    "blocks": 2638
+    "blocks": 19845
   },
   {
-    "name": "inverted_forest_shrine",
+    "name": "colossal_forest",
     "kind": "underground",
     "size": [
-      31,
-      18,
-      31
+      41,
+      22,
+      41
     ],
-    "blocks": 4023
+    "blocks": 9062
   },
   {
-    "name": "golden_city_gate",
+    "name": "golden_palace",
     "kind": "surface",
     "size": [
-      27,
-      17,
-      20
+      41,
+      23,
+      33
     ],
-    "blocks": 1711
+    "blocks": 7812
   },
   {
-    "name": "sixth_layer_labyrinth",
+    "name": "relic_vault",
     "kind": "underground",
     "size": [
-      35,
-      15,
-      35
+      33,
+      20,
+      33
     ],
-    "blocks": 18375
+    "blocks": 4981
+  },
+  {
+    "name": "beast_hive",
+    "kind": "underground",
+    "size": [
+      37,
+      22,
+      37
+    ],
+    "blocks": 7095
+  },
+  {
+    "name": "abyss_monument",
+    "kind": "surface",
+    "size": [
+      37,
+      28,
+      37
+    ],
+    "blocks": 7288
+  },
+  {
+    "name": "ghetto",
+    "kind": "underground",
+    "pieces": 8,
+    "jigsaw": true
   }
 ]

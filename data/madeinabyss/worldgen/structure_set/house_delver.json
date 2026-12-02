@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:house_delver",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6102,
+    "spacing": 20,
+    "separation": 8,
+    "spread_type": "linear"
+  }
+}

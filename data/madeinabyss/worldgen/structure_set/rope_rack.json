@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:rope_rack",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6803,
+    "spacing": 12,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

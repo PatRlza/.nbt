@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:abyss_signal_post",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6603,
+    "spacing": 24,
+    "separation": 12,
+    "spread_type": "linear"
+  }
+}

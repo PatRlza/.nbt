@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:house_rich",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6108,
+    "spacing": 26,
+    "separation": 12,
+    "spread_type": "linear"
+  }
+}

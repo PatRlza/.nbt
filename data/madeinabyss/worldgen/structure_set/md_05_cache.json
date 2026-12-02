@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:md_05_cache",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6505,
+    "spacing": 14,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

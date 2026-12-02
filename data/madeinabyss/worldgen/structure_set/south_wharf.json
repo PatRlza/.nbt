@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:south_wharf",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6006,
+    "spacing": 60,
+    "separation": 30,
+    "spread_type": "linear"
+  }
+}

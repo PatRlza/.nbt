@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:memorial_niche",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6804,
+    "spacing": 14,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

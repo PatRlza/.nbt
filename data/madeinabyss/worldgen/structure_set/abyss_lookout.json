@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:abyss_lookout",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6601,
+    "spacing": 30,
+    "separation": 14,
+    "spread_type": "linear"
+  }
+}

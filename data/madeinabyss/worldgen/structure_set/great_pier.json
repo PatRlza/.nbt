@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:great_pier",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6002,
+    "spacing": 60,
+    "separation": 30,
+    "spread_type": "linear"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:notice_board",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6802,
+    "spacing": 12,
+    "separation": 6,
+    "spread_type": "linear"
+  }
+}

@@ -194,5 +194,415 @@
       28
     ],
     "blocks": 7325
+  },
+  {
+    "name": "great_gate",
+    "kind": "surface",
+    "size": [
+      36,
+      20,
+      30
+    ],
+    "blocks": 18346
+  },
+  {
+    "name": "great_pier",
+    "kind": "surface",
+    "size": [
+      40,
+      11,
+      30
+    ],
+    "blocks": 10913
+  },
+  {
+    "name": "guild_hq",
+    "kind": "surface",
+    "size": [
+      42,
+      25,
+      40
+    ],
+    "blocks": 36817
+  },
+  {
+    "name": "belchero",
+    "kind": "surface",
+    "size": [
+      40,
+      23,
+      34
+    ],
+    "blocks": 27076
+  },
+  {
+    "name": "windmill",
+    "kind": "surface",
+    "size": [
+      24,
+      28,
+      27
+    ],
+    "blocks": 15597
+  },
+  {
+    "name": "south_wharf",
+    "kind": "surface",
+    "size": [
+      42,
+      11,
+      32
+    ],
+    "blocks": 12515
+  },
+  {
+    "name": "house_worker",
+    "kind": "surface",
+    "size": [
+      9,
+      10,
+      9
+    ],
+    "blocks": 589
+  },
+  {
+    "name": "house_delver",
+    "kind": "surface",
+    "size": [
+      11,
+      13,
+      10
+    ],
+    "blocks": 1089
+  },
+  {
+    "name": "house_loner",
+    "kind": "surface",
+    "size": [
+      7,
+      9,
+      8
+    ],
+    "blocks": 360
+  },
+  {
+    "name": "house_port",
+    "kind": "surface",
+    "size": [
+      10,
+      11,
+      9
+    ],
+    "blocks": 739
+  },
+  {
+    "name": "house_merchant",
+    "kind": "surface",
+    "size": [
+      12,
+      14,
+      11
+    ],
+    "blocks": 1459
+  },
+  {
+    "name": "house_master",
+    "kind": "surface",
+    "size": [
+      13,
+      12,
+      12
+    ],
+    "blocks": 1453
+  },
+  {
+    "name": "house_old",
+    "kind": "surface",
+    "size": [
+      9,
+      10,
+      9
+    ],
+    "blocks": 589
+  },
+  {
+    "name": "house_rich",
+    "kind": "surface",
+    "size": [
+      15,
+      15,
+      12
+    ],
+    "blocks": 1928
+  },
+  {
+    "name": "workshop_mechanic",
+    "kind": "surface",
+    "size": [
+      9,
+      10,
+      13
+    ],
+    "blocks": 891
+  },
+  {
+    "name": "workshop_rope",
+    "kind": "surface",
+    "size": [
+      9,
+      12,
+      13
+    ],
+    "blocks": 1043
+  },
+  {
+    "name": "forge",
+    "kind": "surface",
+    "size": [
+      9,
+      12,
+      11
+    ],
+    "blocks": 892
+  },
+  {
+    "name": "fish_shop",
+    "kind": "surface",
+    "size": [
+      9,
+      10,
+      9
+    ],
+    "blocks": 589
+  },
+  {
+    "name": "warehouse_cargo",
+    "kind": "surface",
+    "size": [
+      16,
+      15,
+      23
+    ],
+    "blocks": 4623
+  },
+  {
+    "name": "loading_platform",
+    "kind": "surface",
+    "size": [
+      20,
+      11,
+      16
+    ],
+    "blocks": 2601
+  },
+  {
+    "name": "well",
+    "kind": "surface",
+    "size": [
+      7,
+      8,
+      7
+    ],
+    "blocks": 205
+  },
+  {
+    "name": "pump_station",
+    "kind": "surface",
+    "size": [
+      9,
+      11,
+      11
+    ],
+    "blocks": 802
+  },
+  {
+    "name": "drain_hatch",
+    "kind": "surface",
+    "size": [
+      5,
+      3,
+      5
+    ],
+    "blocks": 40
+  },
+  {
+    "name": "md_01_cellar",
+    "kind": "underground",
+    "size": [
+      9,
+      5,
+      10
+    ],
+    "blocks": 406
+  },
+  {
+    "name": "md_02_pump",
+    "kind": "underground",
+    "size": [
+      9,
+      7,
+      11
+    ],
+    "blocks": 515
+  },
+  {
+    "name": "md_03_warehouse",
+    "kind": "underground",
+    "size": [
+      11,
+      11,
+      14
+    ],
+    "blocks": 1303
+  },
+  {
+    "name": "md_04_well",
+    "kind": "underground",
+    "size": [
+      7,
+      18,
+      7
+    ],
+    "blocks": 882
+  },
+  {
+    "name": "md_05_cache",
+    "kind": "surface",
+    "size": [
+      7,
+      4,
+      8
+    ],
+    "blocks": 197
+  },
+  {
+    "name": "md_06_contraband",
+    "kind": "underground",
+    "size": [
+      7,
+      4,
+      13
+    ],
+    "blocks": 337
+  },
+  {
+    "name": "md_07_signal",
+    "kind": "surface",
+    "size": [
+      7,
+      14,
+      8
+    ],
+    "blocks": 587
+  },
+  {
+    "name": "md_08_collapsed",
+    "kind": "surface",
+    "size": [
+      9,
+      9,
+      10
+    ],
+    "blocks": 622
+  },
+  {
+    "name": "abyss_lookout",
+    "kind": "surface",
+    "size": [
+      11,
+      5,
+      9
+    ],
+    "blocks": 354
+  },
+  {
+    "name": "abyss_guard_post",
+    "kind": "surface",
+    "size": [
+      7,
+      9,
+      8
+    ],
+    "blocks": 360
+  },
+  {
+    "name": "abyss_signal_post",
+    "kind": "surface",
+    "size": [
+      5,
+      12,
+      5
+    ],
+    "blocks": 117
+  },
+  {
+    "name": "rare_old_repair",
+    "kind": "surface",
+    "size": [
+      9,
+      6,
+      9
+    ],
+    "blocks": 364
+  },
+  {
+    "name": "rare_new_build",
+    "kind": "surface",
+    "size": [
+      9,
+      4,
+      9
+    ],
+    "blocks": 171
+  },
+  {
+    "name": "rare_delver_home",
+    "kind": "surface",
+    "size": [
+      11,
+      13,
+      10
+    ],
+    "blocks": 1089
+  },
+  {
+    "name": "market_stall",
+    "kind": "surface",
+    "size": [
+      7,
+      5,
+      5
+    ],
+    "blocks": 95
+  },
+  {
+    "name": "notice_board",
+    "kind": "surface",
+    "size": [
+      5,
+      5,
+      3
+    ],
+    "blocks": 25
+  },
+  {
+    "name": "rope_rack",
+    "kind": "surface",
+    "size": [
+      5,
+      5,
+      3
+    ],
+    "blocks": 26
+  },
+  {
+    "name": "memorial_niche",
+    "kind": "surface",
+    "size": [
+      5,
+      5,
+      4
+    ],
+    "blocks": 39
   }
 ]

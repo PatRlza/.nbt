@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:md_02_pump",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6502,
+    "spacing": 16,
+    "separation": 8,
+    "spread_type": "linear"
+  }
+}

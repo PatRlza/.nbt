@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:belchero",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 6004,
+    "spacing": 60,
+    "separation": 30,
+    "spread_type": "linear"
+  }
+}

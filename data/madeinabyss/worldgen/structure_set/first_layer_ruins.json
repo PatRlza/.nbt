@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:first_layer_ruins",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 707,
+    "spacing": 32,
+    "separation": 14,
+    "spread_type": "linear"
+  }
+}

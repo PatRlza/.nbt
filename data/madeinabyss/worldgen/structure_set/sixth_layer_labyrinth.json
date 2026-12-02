@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "madeinabyss:sixth_layer_labyrinth",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 111,
+    "spacing": 40,
+    "separation": 18,
+    "spread_type": "linear"
+  }
+}
